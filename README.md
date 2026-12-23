@@ -75,6 +75,7 @@ These are practical online tools that are highly useful for everyday design, pro
 | [Image Color Picker](https://www.google.com/search?q=color+picker+online) | Pick exact HEX, RGB, and HSL values from uploaded artwork. |
 | [SVG Background Generator](https://www.svgbackgrounds.com/) | Create reusable background patterns and SVG graphics for web projects. |
 | [Gradient Generator](https://cssgradient.io/) | Create linear, radial, and conic CSS gradients quickly. |
+| [PixelArtHive](https://pixelarthive.com/) | Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally. |
 
 ### PDF & Document Tools
 
