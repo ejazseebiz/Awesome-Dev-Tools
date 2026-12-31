@@ -134,6 +134,7 @@ These are practical online tools that are highly useful for everyday design, pro
 | [Slack](https://slack.com/) | Team communication and collaboration platform. |
 | [Linear](https://linear.app/) | Modern issue tracking and project planning for engineering teams. |
 | [Trello](https://trello.com/) | Kanban boards for task and workflow management. |
+| [Zipline](https://zipline.fast/) | Linux runners for GitHub Actions jobs, with 12,000 free vCPU-minutes per month. |
 
 ---
 
